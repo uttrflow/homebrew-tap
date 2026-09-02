@@ -21,9 +21,15 @@ cask "uttrflow" do
   # Sparkle is compiled in and checks on its own schedule, so `brew upgrade` should
   # not fight it for control of the installed copy.
   auto_updates true
-  depends_on macos: ">= :tahoe"
+  depends_on macos: :tahoe
 
   app "Uttrflow.app"
+
+  zap trash: [
+    "~/Library/Application Support/Uttrflow",
+    "~/Library/Caches/com.uttrflow.Uttrflow",
+    "~/Library/Preferences/com.uttrflow.Uttrflow.plist",
+  ]
 
   caveats <<~EOS
     This build is not notarised by Apple, so macOS quarantines it and will say the
@@ -35,10 +41,4 @@ cask "uttrflow" do
     step is needed however the app is installed. It goes away once the app is signed
     with a Developer ID and notarised.
   EOS
-
-  zap trash: [
-    "~/Library/Application Support/Uttrflow",
-    "~/Library/Caches/com.uttrflow.Uttrflow",
-    "~/Library/Preferences/com.uttrflow.Uttrflow.plist",
-  ]
 end
