@@ -1,12 +1,8 @@
 cask "uttrflow" do
-  version "0.4.0"
-  sha256 "ba1ff7d46201343c6a5379fb1bb04e1fc62bec5512dceb60c7d1ad5ce138c848"
+  version "26.1115.0"
+  sha256 "27a2484fc7da0cb8b71b99624534ddb982d377c10f71d3a92d5e17252ed1111a"
 
-  # The tag carries the build's commit because this image is not notarised, and
-  # Scripts/publish.sh refuses to give an unnotarised build a bare version tag —
-  # that tag belongs to the notarised release of the same version, whenever it exists.
-  url "https://github.com/uttrflow/releases/releases/download/v#{version}-test.90a5262/Uttrflow.dmg",
-      verified: "github.com/uttrflow/releases/"
+  url "https://github.com/uttrflow/releases/releases/download/v#{version}/Uttrflow.dmg"
   name "Uttrflow"
   desc "Voice dictation and clipboard manager that runs on your own machine"
   homepage "https://uttrflow.com/"
