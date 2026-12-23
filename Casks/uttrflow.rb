@@ -1,6 +1,6 @@
 cask "uttrflow" do
-  version "26.1115.0"
-  sha256 "27a2484fc7da0cb8b71b99624534ddb982d377c10f71d3a92d5e17252ed1111a"
+  version "26.1214.0"
+  sha256 "aff807cd350dfda806ba3c0e9f11bdb77b383219537bfaab7b13212769ec7f48"
 
   url "https://github.com/uttrflow/releases/releases/download/v#{version}/Uttrflow.dmg"
   name "Uttrflow"
